@@ -1,18 +1,18 @@
-Deploy a Static Website Using GitHub Pages
+# Deploy a Static Website Using GitHub Pages
 
 This task explains how to host any static website (HTML, CSS, JavaScript) for free using GitHub Pages.
 
-🚀 Objective
+##  Objective
 Deploy a static website online through GitHub Pages and make it publicly accessible using the URL:
 https://kushparsai.github.io
 
-🛠 Tools Required
+## Tools Required
 GitHub Account
 Git CLI or GitHub Desktop
 Any static website files (HTML, CSS, JS)
 
 
- Steps to Complete the Task
+## Steps to Complete the Task
  1. Create a GitHub Repository
 Log in to your GitHub account.
 Create a new repository named:
@@ -52,4 +52,4 @@ Open:
 https://kushparsai.github.io
 
 
-Your static site is now live on the internet.
+# Your static site is now live on the internet.
